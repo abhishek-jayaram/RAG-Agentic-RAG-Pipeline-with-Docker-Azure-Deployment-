@@ -1,0 +1,1 @@
+Designed and implemented an end-to-end RAG and Agentic RAG pipeline for IT support documentation using PDF data, leveraging the Typesense search engine to enable fast and accurate responses while significantly reducing latency. This solution serves as a prototype for an industry-grade, agent-based conversational chatbot system.
